@@ -2,21 +2,15 @@
 
 ## 说明
 
-目前，大多数群聊中的 QQ
-机器人都采用"伪用户"的方式，即通过第三方软件接入已注册的 QQ 账号。从 QQ
-官方的角度来看，这些软件属于"外挂软件"，QQ
-官方对此类实现采取了各种技术和非技术手段进行打击。
+目前，大多数群聊中的 QQ 机器人都采用"伪用户"的方式，即通过第三方软件接入已注册的 QQ 账号。从 QQ 官方的角度来看，这些软件属于"外挂软件"，QQ 官方对此类实现采取了各种技术和非技术手段进行打击。
 
-QQ
-官方会监测账号行为以区分正常用户和机器人，例如检测异常登录方式或频繁的多地区登录等。虽然具体的检测细节未知，但已经确认的是，当
-QQ
-账号被识别为机器人时，可能会面临警告、封禁，甚至临时或**永久冻结**的处罚。
+QQ 官方会监测账号行为以区分正常用户和机器人，例如检测异常登录方式或频繁的多地区登录等。虽然具体的检测细节未知，但已经确认的是，当 QQ 账号被识别为机器人时，可能会面临警告、封禁，甚至临时或**永久冻结**的处罚。
 
 虽然不同方案之间存在较大差异（例如基于 Android QQ 协议的 [Go-cqhttp](#Go-cqhttp) 已基本无法使用，而基于 NTQQ 协议的 [Lagrange](#Lagrange) 和 [LLOneBot](#LLOneBot) 方案则较为稳定），但这些方案均由第三方软件社区提供，并不受到官方支持。
 
 因此，是否在 QQ 平台上搭建非官方机器人需要谨慎考虑。同时，第三方方案的可用性可能会随时间变化，我们无法提供任何保证。在 QQ 平台上选择使用何种方案取决于个人意愿。 
 
-> [!WARNING]
+> [!CAUTION]
 > 如果出现 QQ 账号被冻结等情况，我们无力解决此类问题，也不会为相应后果负责。
 
 ## Lagrange
@@ -31,25 +25,25 @@ QQ
 
 或者从 Lagrange 的 [GitHub Release](https://github.com/LagrangeDev/Lagrange.Core/releases) 上下载 Nightly 版本。
 
-  系统类型             压缩文件
-  -------------------- -----------------------------------------------------------
-  Intel 版 MacOS       `Lagrange.OneBot_osx-x64_8.0.zip`
-  M1 版 MacOS          `Lagrange.OneBot_osx-arm64_8.0.zip`
-  64 位 Linux          `Lagrange.Onebot_linux-x64_8.0.zip`
-  arm64 Linux          `Lagrange.OneBot_linux-arm64_8.0.zip`
-  armv7 Linux          `Lagrange.OneBot_linux-arm_8.0.zip`
-  64 位 Linux (musl)   `Lagrange.Onebot_linux-musl-x64_8.0.zip`
-  arm64 Linux (musl)   `Lagrange.OneBot_linux-musl-arm64_8.0.zip`
-  armv7 Linux (musl)   `Lagrange.OneBot_linux-musl-arm_8.0.zip`
-  32 位 Windows        `Lagrange.OneBot_win-x86_8.0.zip`
-  64 位 Windows        `Lagrange.OneBot_win-x64_8.0.zip`
+ | 系统类型           | 压缩文件 | 
+ | -------------------- | ----------------------------------------------------------- | 
+ | Intel 版 MacOS     | `Lagrange.OneBot_osx-x64_8.0.zip` | 
+ | M1 版 MacOS        | `Lagrange.OneBot_osx-arm64_8.0.zip` | 
+ | 64 位 Linux        | `Lagrange.Onebot_linux-x64_8.0.zip` | 
+ | arm64 Linux        | `Lagrange.OneBot_linux-arm64_8.0.zip` | 
+ | armv7 Linux        | `Lagrange.OneBot_linux-arm_8.0.zip` | 
+ | 64 位 Linux (musl) | `Lagrange.Onebot_linux-musl-x64_8.0.zip` | 
+ | arm64 Linux (musl) | `Lagrange.OneBot_linux-musl-arm64_8.0.zip` | 
+ | armv7 Linux (musl) | `Lagrange.OneBot_linux-musl-arm_8.0.zip` | 
+ | 32 位 Windows      | `Lagrange.OneBot_win-x86_8.0.zip` | 
+ | 64 位 Windows      | `Lagrange.OneBot_win-x64_8.0.zip` | 
 
 解压下载好的文件到一个已经预先准备好的文件夹中。
 
 运行 Lagrange。此时将提示： 
 ```
-No exist config file, create it now... Please Edit the appsettings.json to set configs and press any
-key to continue
+No exist config file, create it now... 
+Please Edit the appsettings.json to set configs and press any key to continue
 ```
 
 程序将会自动在存放 Lagrange 文件夹的目录下生成一个默认配置文件 `appsettings.json`。
@@ -66,7 +60,7 @@ key to continue
 
 接下来，请在 Lagrange 的配置文件中设置对应的连接方式。
 
-```json
+```
  {
   ...
   "Implementations": [
@@ -90,7 +84,7 @@ key to continue
 修改完文件后扫码登录即可。 
 
 > [!NOTE]
-> 若在配置中遇到问题，请参见 [https://github.com/LagrangeDev/Lagrange.Core/blob/master/README_zh.md Lagrange README 文件]。
+> 若在配置中遇到问题，请参见 [Lagrange README 文件](https://github.com/LagrangeDev/Lagrange.Core/blob/master/README_zh.md)。
 
 ## LLOneBot
 
@@ -102,7 +96,7 @@ key to continue
 
 请参考[官方文档](https://llonebot.github.io/zh-CN/guide/getting-started)中的说明进行插件的安装。
 
-> [!CAUTION]
+> [!WARNING]
 > 不建议用户随意更新 QQ 客户端。由于 QQ 客户端检测机制可能的变化，更新客户端可能会导致原有方案不可用。
 
 ### 配置
@@ -111,14 +105,13 @@ key to continue
 
    `qq_account =` - 机器人的 QQ 号。
 
-   `qq_host = \"127.0.0.1:11451\"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 LLOnebot 反向连接。
+   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 LLOnebot 反向连接。
 
-   `qq_frame_type = \"LLOneBot\"` - 告诉机器人正在使用 LLOneBot，以处理兼容性问题。
+   `qq_frame_type = "LLOneBot"` - 告诉机器人正在使用 LLOneBot，以处理兼容性问题。
 
 安装 LLOneBot 完成后重新登录 QQ，进入 LLOneBot 的设置页。
 
-打开"启用反向 Websocket 服务"，点击下方的"添加"，并添加好反向 Websocket
-监听地址。在示例中为 `ws://127.0.0.1:11451/ws`，注意不要删去后面的 `/ws`。
+打开"启用反向 Websocket 服务"，点击下方的"添加"，并添加好反向 Websocket 监听地址。在示例中为 `ws://127.0.0.1:11451/ws`，注意不要删去后面的 `/ws`。
 
 关闭设置窗口，确认配置文件保存。
 
@@ -135,7 +128,7 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 从 NapCatQQ 的 [GitHub Release](https://github.com/NapNeko/NapCatQQ/releases) 下载最新的版本。
 
-> [!CAUTION]
+> [!WARNING]
 > 不建议用户随意更新 QQ 客户端。由于 QQ 客户端检测机制可能的变化，更新客户端可能会导致原有方案不可用。
 
 ### 配置
@@ -144,14 +137,15 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
    `qq_account =` - 机器人的 QQ 号。
 
-   `qq_host = \"127.0.0.1:11451\"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 NapCatQQ 反向连接。
-   `qq_frame_type = \"NapCatQQ\"` - 告诉机器人正在使用 NapCatQQ，以处理兼容性问题。
+   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 NapCatQQ 反向连接。
 
-安装 NapCatQQ 完成后，你需要修改 `config/onebot11.json` 的内容，并重名为 `onebot11\_\<机器人 QQ 号\>.json`。
+   `qq_frame_type = "NapCatQQ"` - 告诉机器人正在使用 NapCatQQ，以处理兼容性问题。
+
+安装 NapCatQQ 完成后，你需要修改 `config/onebot11.json` 的内容，并重名为 `onebot11_<机器人 QQ 号>.json`。
 
 接下来，请在 NapCatQQ 的配置文件中设置对应的连接方式。
 
-```json
+```
 {
     ...
     "reverseWs": {
@@ -176,20 +170,22 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 [OpenShamrock](https://github.com/whitechi73/OpenShamrock) 是基于 Xposed 实现的 QQ 机器人框架，你可以在 Android 手机 / 模拟器中使用 OpenShamrock
 运行机器人。
 
-> [!WARNING]
+> [!CAUTION]
 > 2024 年 8 月 12 日，OpenShamrock 于 GitHub 中的存储库已被归档，开发者已无力继续维护此项目。
 
-> [!WARNING]
-> 2024 年 4 月 2 日，OpenShamrock 开发组于 [https://github.com/whitechi73/OpenShamrock/discussions/272#discussion-6300354 openshamrock/discussion#272] 宣布，OpenShamrock 将会从 &lt;code&gt;1.1.0&lt;/code&gt; 版本起弃用 OneBot V11 支持，迁移至新的 [https://github.com/KarinJS/kritor Kritor] 协议。&lt;br&gt;这意味着 &lt;code&gt;1.1.0&lt;/code&gt; 及之后版本的 OpenShamrock 将不再支持 OneBot V11，以下内容也不再适用。请仔细辨别，以免带来不必要的困扰。
-
 > [!CAUTION]
+> 2024 年 4 月 2 日，OpenShamrock 开发组于 [openshamrock/discussion#272](https://github.com/whitechi73/OpenShamrock/discussions/272#discussion-6300354) 宣布，OpenShamrock 将会从 `1.1.0` 版本起弃用 OneBot V11 支持，迁移至新的 [Kritor](https://github.com/KarinJS/kritor) 协议。
+> 
+> 这意味着 `1.1.0` 及之后版本的 OpenShamrock 将不再支持 OneBot V11，以下内容也不再适用。请仔细辨别，以免带来不必要的困扰。
+
+> [!WARNING]
 > 此方式需要一定的安卓（Android）的开发基础，可能需要对 Root、命令行等有一定了解。
 
 ### 安装
 
 请参考[官方文档](https://whitechi73.github.io/OpenShamrock)中的说明进行框架的安装。
 
-> [!CAUTION]
+> [!WARNING]
 > 本文不会涉及对 Root 手机的说明，也不会对 Root 手机造成的任何后果负责。
 
 ### 配置
@@ -197,8 +193,10 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 请在机器人配置文件填写以下配置项：
 
    `qq_account =` - 机器人的 QQ 号。
-   `qq_host = \"127.0.0.1:11451\"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 OpenShamrock 反向连接。
-   `qq_frame_type = \"OpenShamrock\"` - 告诉机器人正在使用 OpenShamrock，以处理兼容性问题。
+
+   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 OpenShamrock 反向连接。
+
+   `qq_frame_type = "OpenShamrock"` - 告诉机器人正在使用 OpenShamrock，以处理兼容性问题。
 
 安装 OpenShamrock 完成后，请配置以下选项：
 
@@ -212,12 +210,12 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 一个新注册的 QQ 账号仅需完成基础配置即可，但为了避免在机器人使用后期时遇到 Code45 等问题，建议配置使用签名服务器。
 
-> [!WARNING]
-> 根据 [https://github.com/Mrs4s/go-cqhttp/issues/2471 go-cqhttp/issue#2471]，开发者已无力继续维护此项目。
+> [!CAUTION]
+> 根据 [go-cqhttp/issue#2471](https://github.com/Mrs4s/go-cqhttp/issues/2471)，开发者已无力继续维护此项目。
 >
 > 在未来 qsign 签名服务彻底被官方封死之后，Go-cqhttp 将无法继续使用，请窒息。
 
-> [!WARNING]
+> [!CAUTION]
 > 由于 QQ 官方的持续检测，使用 Go-cqhttp 连接的成功率越来越低。即使成功连接，也可能面临频繁冻结等情况。不推荐任何用户再使用此方案连接 QQ 平台。
 
 ### 下载与安装
@@ -227,18 +225,18 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 从 Go-cqhttp 的 [GitHub Release](https://github.com/Mrs4s/go-cqhttp/releases/latest)
 下载最新的版本。
 
-  系统类型         可执行文件                                     压缩文件
-  ---------------- ---------------------------------------------- ------------------------------------------------
-  Intel 版 MacOS   N/A                                            `go-cqhttp_darwin_amd64.tar.gz`
-  M1 版 MacOS      N/A                                            `go-cqhttp_darwin_arm64.tar.gz`
-  32 位 Linux      N/A                                            `go-cqhttp_linux_386.tar.gz`
-  64 位 Linux      N/A                                            `go-cqhttp_linux_amd64.tar.gz`
-  arm64 Linux      N/A                                            `go-cqhttp_linux_arm64.tar.gz`
-  armv7 Linux      N/A                                            `go-cqhttp_linux_armv7.tar.gz`
-  32 位 Windows    `go-cqhttp_windows_386.exe`     `go-cqhttp_windows_386.zip`
-  64 位 Windows    `go-cqhttp_windows_amd64.exe`   `go-cqhttp_windows_amd64.zip`
-  arm64 Windows    `go-cqhttp_windows_arm64.exe`   `go-cqhttp_windows_arm64.zip`
-  armv7 Windows    `go-cqhttp_windows_armv7.exe`   `go-cqhttp_windows_armv7.zip`
+ | 系统类型       | 可执行文件                                   | 压缩文件 | 
+ | ---------------- | ---------------------------------------------- | ------------------------------------------------ | 
+ | Intel 版 MacOS | N/A                                          | `go-cqhttp_darwin_amd64.tar.gz` | 
+ | M1 版 MacOS    | N/A                                          | `go-cqhttp_darwin_arm64.tar.gz` | 
+ | 32 位 Linux    | N/A                                          | `go-cqhttp_linux_386.tar.gz` | 
+ | 64 位 Linux    | N/A                                          | `go-cqhttp_linux_amd64.tar.gz` | 
+ | arm64 Linux    | N/A                                          | `go-cqhttp_linux_arm64.tar.gz` | 
+ | armv7 Linux    | N/A                                          | `go-cqhttp_linux_armv7.tar.gz` | 
+ | 32 位 Windows  | `go-cqhttp_windows_386.exe`   | `go-cqhttp_windows_386.zip` | 
+ | 64 位 Windows  | `go-cqhttp_windows_amd64.exe` | `go-cqhttp_windows_amd64.zip` | 
+ | arm64 Windows  | `go-cqhttp_windows_arm64.exe` | `go-cqhttp_windows_arm64.zip` | 
+ | armv7 Windows  | `go-cqhttp_windows_armv7.exe` | `go-cqhttp_windows_armv7.zip` | 
 
 解压下载好的文件到一个已经预先准备好的文件夹中。
 
@@ -255,7 +253,8 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 请在机器人配置文件填写以下配置项：
 
    `qq_account =` - 机器人的 QQ 号。
-   `qq_host = \"127.0.0.1:11451\"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Go-cqhttp 反向连接。
+
+   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Go-cqhttp 反向连接。
 
 接下来，请在 Go-cqhttp 的配置文件中设置对应的连接方式。
 
@@ -284,12 +283,12 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 部署签名服务，即使用开源签名服务 *~~[qsign](https://github.com/fuqiuluo/unidbg-fetch-qsign)~~*，是目前用来绕过检测的最有效手段。
 
-> [!WARNING]
+> [!CAUTION]
 > 原 qsign 作者已因**不可抗力**无法再维护此项目，对应 GitHub 储存库也已删除，该方法会在未来逐渐失效，请做好预期准备。
 
 你可以使用别人搭好的 qsign 服务，也可以自己在本地搭建一个： 
 
-> [!CAUTION]
+> [!WARNING]
 > 如果你的动手能力足够强或者有足够的电脑知识，**强烈推荐**自己搭建本地签名服务器。
 >
 >使用他人的签名服务可能会泄漏以下信息：
@@ -310,7 +309,7 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 自行安装 JRE 17（Java Runtime Environment 17），请善用搜索引擎查找安装方法。
 
-在 *~~[qsign](https://github.com/fuqiuluo/unidbg-fetch-qsign)~~*的 Release 界面中下载最新版本，并解压到一个提前准备好的文件夹中。
+在 *~~[qsign](https://github.com/fuqiuluo/unidbg-fetch-qsign)~~* 的 Release 界面中下载最新版本，并解压到一个提前准备好的文件夹中。
 
 删除与 go-cqhttp 同级目录下的 `data` 文件夹和 `device.json` 文件。
 
@@ -320,7 +319,7 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 bin/unidbg-fetch-qsign --basePath=txlib/<你要使用的版本>
 ```
 
-请替换 `\<你要使用的版本\>` 字段为在存放 qsign 的文件夹 `txlib` 目录存在的版本。例：`\--basePath=txlib/8.9.73`
+请替换 `<你要使用的版本>` 字段为在存放 qsign 的文件夹 `txlib` 目录存在的版本。例：`--basePath=txlib/8.9.73`
 
 > [!IMPORTANT]
 > 在选择版本时，应当遵从以下原则：
@@ -343,7 +342,7 @@ bin/unidbg-fetch-qsign --basePath=txlib/<你要使用的版本>
 
 运行 go-cqhttp 以生成设备文件。
 
-下载对应版本的[安卓手机协议](https://github.com/MrXiaoM/qsign/blob/mirai/txlib/)并将其重命名为 `1.json`。将该文件储存在与 Go-cqhttp 同一目录下的 `data\\versions` 文件夹中。
+下载对应版本的[安卓手机协议](https://github.com/MrXiaoM/qsign/blob/mirai/txlib/)并将其重命名为 `1.json`。将该文件储存在与 Go-cqhttp 同一目录下的 `data\versions` 文件夹中。
 
 在与 go-cqhttp 同一目录下的 `device.json` 文件夹中，并修改以下字段：
 
@@ -361,7 +360,7 @@ bin/unidbg-fetch-qsign --basePath=txlib/<你要使用的版本>
 
 QQ 频道消息的处理仍然处于测试阶段，由于 Go-cqhttp 对频道消息支持的不完善，频道内消息无法撤回，且频道列表不会自动刷新（加入新频道需要手动重启一次 Go-cqhttp）。
 
-在其生成的 `device.json` 中寻找 `"protocol\":6,` 字段，将本处的数值修改为 `1`（Android Phone）、`5`（iPad）或 `6`（Android Pad）均可启用此功能。
+在其生成的 `device.json` 中寻找 `"protocol":6,` 字段，将本处的数值修改为 `1`（Android Phone）、`5`（iPad）或 `6`（Android Pad）均可启用此功能。
 
 > [!NOTE]
-> 关于 Go-cqhttp 选用以上方式登录时出现的的 Code45 或其他登录问题，请根据 Go-cqhttp 官方 [https://github.com/Mrs4s/go-cqhttp Issue] 对照解决，或选用除以上协议外的其他协议。
+> 关于 Go-cqhttp 选用以上方式登录时出现的的 Code45 或其他登录问题，请根据 Go-cqhttp 官方 [Issue](https://github.com/Mrs4s/go-cqhttp)] 对照解决，或选用除以上协议外的其他协议。

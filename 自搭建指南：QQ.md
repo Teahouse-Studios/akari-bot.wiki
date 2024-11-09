@@ -363,4 +363,4 @@ QQ 频道消息的处理仍然处于测试阶段，由于 Go-cqhttp 对频道消
 在其生成的 `device.json` 中寻找 `"protocol":6,` 字段，将本处的数值修改为 `1`（Android Phone）、`5`（iPad）或 `6`（Android Pad）均可启用此功能。
 
 > [!NOTE]
-> 关于 Go-cqhttp 选用以上方式登录时出现的的 Code45 或其他登录问题，请根据 Go-cqhttp 官方 [Issue](https://github.com/Mrs4s/go-cqhttp)] 对照解决，或选用除以上协议外的其他协议。
+> 关于 Go-cqhttp 选用以上方式登录时出现的的 Code45 或其他登录问题，请根据 Go-cqhttp 官方 [Issue](https://github.com/Mrs4s/go-cqhttp) 对照解决，或选用除以上协议外的其他协议。

@@ -50,9 +50,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ### 配置
 
-请在机器人配置文件填写以下配置项：
+请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
+
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
 
 接下来，请在 Lagrange 的配置文件中设置对应的连接方式。
 
@@ -97,9 +99,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ### 配置
 
-请在机器人配置文件填写以下配置项：
+请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
 
-   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 LLOnebot 反向连接。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
+
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
 
 安装 LLOneBot 完成后重新登录 QQ，进入 LLOneBot 的设置页。
 
@@ -125,10 +129,11 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 ### 配置
 
-请在机器人配置文件填写以下配置项：
+请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
 
-   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 NapCatQQ 反向连接。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
 安装 NapCatQQ 完成后，你需要修改 `config/onebot11.json` 的内容，并重名为 `onebot11_<机器人 QQ 号>.json`。
 
 接下来，请在 NapCatQQ 的配置文件中设置对应的连接方式。
@@ -178,9 +183,11 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 ### 配置
 
-请在机器人配置文件填写以下配置项：
+请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
 
-   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 OpenShamrock 反向连接。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
+
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
 
 安装 OpenShamrock 完成后，请配置以下选项：
 
@@ -234,9 +241,11 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 ### 基础配置
 
-请在机器人配置文件填写以下配置项：
+请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
 
-   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Go-cqhttp 反向连接。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
+
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
 
 接下来，请在 Go-cqhttp 的配置文件中设置对应的连接方式。
 

@@ -144,7 +144,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
       {
         "name": "AkariBot",// 名字不能重复 唯一标识
         "enable": true,//启用状态
-        "url": "ws://127.0.0.1:8081",// 上报地址
+        "url": "ws://127.0.0.1:8080",// 上报地址
         "messagePostFormat": "array",// 消息上报格式 string/array
         "reportSelfMessage": false,// 是否上报自身消息
         "reconnectInterval": 5000,// 重连间隔

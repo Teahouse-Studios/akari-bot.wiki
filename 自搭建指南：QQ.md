@@ -119,8 +119,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ### 安装
 
-请根据 [NapCatQQ 手册](https://napneko.github.io/zh-CN/guide/getting-started#%E5%AE%89%E8%A3%85-qq)安装官方
-QQ，若 QQ 版本过低可能会导致程序无法正常启动。
+请先安装官方 QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 从 NapCatQQ 的 [GitHub Release](https://github.com/NapNeko/NapCatQQ/releases) 下载最新的版本。
 
@@ -141,12 +140,21 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 ```
 {
     ...
-    "reverseWs": {
-        // 是否启用反向websocket服务
-        "enable": true,
-        // 反向websocket对接的地址, 如["ws://127.0.0.1:8080/onebot/v11/ws"]
-        "urls": ["ws://127.0.0.1:11451/ws"]  // 此处填写先前的 IP 地址和端口，注意不要删去后面的“/ws”   
-    },
+    "websocketClients": [
+      {
+        "name": "AkariBot",// 名字不能重复 唯一标识
+        "enable": true,//启用状态
+        "url": "ws://127.0.0.1:8081",// 上报地址
+        "messagePostFormat": "array",// 消息上报格式 string/array
+        "reportSelfMessage": false,// 是否上报自身消息
+        "reconnectInterval": 5000,// 重连间隔
+        "token": "",// 鉴权密钥
+        "debug": false,// raw数据上报
+        "heartInterval": 30000,// 心跳周期
+      }
+    ]
+    ...
+}
     ...
 }
 ```
@@ -154,9 +162,9 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 > [!IMPORTANT]
 > 请删除 JSON 文件的所有注释，否则无法正常读取。
 
-也可以使用 WebUI 进行配置，详见 [NapCat 手册](https://napneko.github.io/zh-CN/guide/config)。
+也可以使用 WebUI 进行配置，详见 [NapCat 手册](https://napneko.github.io/config/basic)。
 
-修改完文件后请根据 [NapCatQQ 教程](https://napneko.github.io/zh-CN/guide/getting-started#%E5%90%AF%E5%8A%A8)启动程序，扫码登录即可。
+修改完文件后请根据 [NapCat 手册教程](https://napneko.github.io/guide/install)启动程序，扫码登录即可。
 
 ## OpenShamrock
 

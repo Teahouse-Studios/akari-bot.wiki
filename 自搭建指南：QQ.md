@@ -52,11 +52,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 请在机器人配置文件填写以下配置项：
 
-   `qq_account =` - 机器人的 QQ 号。
-
-   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
-
-   `qq_frame_type = "Lagrange"` - 告诉机器人正在使用 Lagrange，以处理兼容性问题。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
 接下来，请在 Lagrange 的配置文件中设置对应的连接方式。
 
@@ -69,7 +65,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
       "Type": "ReverseWebSocket",
       // 此处填写先前的 IP 地址和端口
       "Host": "127.0.0.1",
-      "Port": 11451,
+      "Port": 8080,
       "Suffix": "/ws",
       ...
     }
@@ -103,15 +99,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 请在机器人配置文件填写以下配置项：
 
-   `qq_account =` - 机器人的 QQ 号。
-
-   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 LLOnebot 反向连接。
-
-   `qq_frame_type = "LLOneBot"` - 告诉机器人正在使用 LLOneBot，以处理兼容性问题。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 LLOnebot 反向连接。
 
 安装 LLOneBot 完成后重新登录 QQ，进入 LLOneBot 的设置页。
 
-打开"启用反向 Websocket 服务"，点击下方的"添加"，并添加好反向 Websocket 监听地址。在示例中为 `ws://127.0.0.1:11451/ws`，注意不要删去后面的 `/ws`。
+打开"启用反向 Websocket 服务"，点击下方的"添加"，并添加好反向 Websocket 监听地址。在示例中为 `ws://127.0.0.1:8080/ws`，注意不要删去后面的 `/ws`。
 
 关闭设置窗口，确认配置文件保存。
 
@@ -135,11 +127,7 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 请在机器人配置文件填写以下配置项：
 
-   `qq_account =` - 机器人的 QQ 号。
-
-   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 NapCatQQ 反向连接。
-
-   `qq_frame_type = "NapCatQQ"` - 告诉机器人正在使用 NapCatQQ，以处理兼容性问题。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 NapCatQQ 反向连接。
 
 安装 NapCatQQ 完成后，你需要修改 `config/onebot11.json` 的内容，并重名为 `onebot11_<机器人 QQ 号>.json`。
 
@@ -192,15 +180,11 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 请在机器人配置文件填写以下配置项：
 
-   `qq_account =` - 机器人的 QQ 号。
-
-   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 OpenShamrock 反向连接。
-
-   `qq_frame_type = "OpenShamrock"` - 告诉机器人正在使用 OpenShamrock，以处理兼容性问题。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 OpenShamrock 反向连接。
 
 安装 OpenShamrock 完成后，请配置以下选项：
 
-打开"消息格式为 CQ 码"和"被动 WebSocket"，并添加好被动 Websocket 监听地址。在示例中为 `ws://127.0.0.1:11451/ws`，注意不要删去后面的 `/ws`。
+打开"消息格式为 CQ 码"和"被动 WebSocket"，并添加好被动 Websocket 监听地址。在示例中为 `ws://127.0.0.1:8080/ws`，注意不要删去后面的 `/ws`。
 
 强制杀死 QQ 进程并重新启动 QQ 来应用 OpenShamrock 配置文件。
 
@@ -252,9 +236,7 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
 请在机器人配置文件填写以下配置项：
 
-   `qq_account =` - 机器人的 QQ 号。
-
-   `qq_host = "127.0.0.1:11451"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Go-cqhttp 反向连接。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Go-cqhttp 反向连接。
 
 接下来，请在 Go-cqhttp 的配置文件中设置对应的连接方式。
 
@@ -268,7 +250,7 @@ QQ，若 QQ 版本过低可能会导致程序无法正常启动。
       #- ws-reverse: # 反向 Websocket
       #- pprof: # 性能分析服务器
       - ws-reverse:
-          universal: ws://127.0.0.1:11451/ws # 此处填写先前的 IP 地址和端口，注意不要删去后面的“/ws”
+          universal: ws://127.0.0.1:8080/ws # 此处填写先前的 IP 地址和端口，注意不要删去后面的“/ws”
           reconnect-interval: 3000
           middlewares:
             <<: *default # 引用默认中间件

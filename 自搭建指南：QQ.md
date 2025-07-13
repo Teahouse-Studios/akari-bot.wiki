@@ -168,14 +168,14 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ## OpenShamrock
 
-[OpenShamrock](https://github.com/whitechi73/OpenShamrock) 是基于 Xposed 实现的 QQ 机器人框架，你可以在 Android 手机 / 模拟器中使用 OpenShamrock
+*~~[OpenShamrock](https://github.com/whitechi73/OpenShamrock)~~* 是基于 Xposed 实现的 QQ 机器人框架，你可以在 Android 手机 / 模拟器中使用 OpenShamrock
 运行机器人。
 
 > [!CAUTION]
 > 2024 年 8 月 12 日，OpenShamrock 于 GitHub 中的存储库已被归档，开发者已无力继续维护此项目。
 
 > [!CAUTION]
-> 2024 年 4 月 2 日，OpenShamrock 开发组于 [openshamrock/discussion#272](https://github.com/whitechi73/OpenShamrock/discussions/272#discussion-6300354) 宣布，OpenShamrock 将会从 `1.1.0` 版本起弃用 OneBot V11 支持，迁移至新的 [Kritor](https://github.com/KarinJS/kritor) 协议。
+> 2024 年 4 月 2 日，OpenShamrock 开发组于 *~~[openshamrock/discussion#272](https://github.com/whitechi73/OpenShamrock/discussions/272#discussion-6300354)~~* 宣布，OpenShamrock 将会从 `1.1.0` 版本起弃用 OneBot V11 支持，迁移至新的 [Kritor](https://github.com/KarinJS/kritor) 协议。
 > 
 > 这意味着 `1.1.0` 及之后版本的 OpenShamrock 将不再支持 OneBot V11，以下内容也不再适用。请仔细辨别，以免带来不必要的困扰。
 
@@ -183,8 +183,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 > 此方式需要一定的安卓（Android）的开发基础，可能需要对 Root、命令行等有一定了解。
 
 ### 安装
-
-请参考[官方文档](https://whitechi73.github.io/OpenShamrock)中的说明进行框架的安装。
+请参考 *~~[官方文档](https://whitechi73.github.io/OpenShamrock)~~* 中的说明进行框架的安装。
 
 > [!WARNING]
 > 本文不会涉及对 Root 手机的说明，也不会对 Root 手机造成的任何后果负责。

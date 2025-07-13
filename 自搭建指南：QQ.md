@@ -82,7 +82,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 修改完文件后扫码登录即可。 
 
 > [!NOTE]
-> 若在配置中遇到问题，请参见 [Lagrange README 文件](https://github.com/LagrangeDev/Lagrange.Core/blob/master/README_zh.md)。
+> 若在配置中遇到问题，请参见 [Lagrange 文档](https://lagrangedev.github.io/Lagrange.Doc/v1/Lagrange.Core)。
 
 ## LLOneBot
 

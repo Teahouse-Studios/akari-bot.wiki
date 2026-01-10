@@ -21,7 +21,7 @@ QQ 官方会监测账号行为以区分正常用户和机器人，例如检测�
 
 如果你想使用 Docker 搭建 Lagrange，请转到[使用 Docker](https://github.com/LagrangeDev/Lagrange.Core/blob/master/Docker_zh.md)。
 
-推荐从 Lagrange 的 [GitHub Release](https://github.com/LagrangeDev/Lagrange.Core/releases) 上下载正式或 Nightly 版本。
+推荐从 Lagrange 的 [GitHub Release](https://github.com/LagrangeDev/Lagrange.Core/releases) 上下载 Nightly 版本。
 
  | 系统类型           | 压缩文件 | 
  | -------------------- | ----------------------------------------------------------- | 

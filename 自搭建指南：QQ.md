@@ -52,7 +52,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 接下来，请在 Lagrange 的配置文件中设置对应的连接方式。
 
@@ -101,7 +101,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 安装 LLOneBot 完成后重新登录 QQ，进入 LLOneBot 的设置页。
 
@@ -130,7 +130,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 安装 NapCatQQ 完成后，你需要修改 `config/onebot11.json` 的内容，并重名为 `onebot11_<机器人 QQ 号>.json`。
 
 接下来，请在 NapCatQQ 的配置文件中设置对应的连接方式。
@@ -192,7 +192,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 安装 OpenShamrock 完成后，请配置以下选项：
 
@@ -250,7 +250,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此平台端。
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 接下来，请在 Go-cqhttp 的配置文件中设置对应的连接方式。
 

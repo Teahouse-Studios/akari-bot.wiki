@@ -1,7 +1,7 @@
 WebUI 是可通过浏览器访问的机器人后台管理系统。
 
 ## 安装
-此服务目前已预置在机器人项目中，无须额外安装。详见[自搭建指南#WebUI](https://github.com/Teahouse-Studios/akari-bot/wiki/%E8%87%AA%E6%90%AD%E5%BB%BA%E6%8C%87%E5%8D%97#WebUI)。
+此服务目前已预置在机器人项目中，无须额外安装。详见[[自搭建指南#WebUI]]。
 
 ## 访问
 在启动小可之后，你可以通过浏览器访问 `http://localhost:6485`（默认）来访问 WebUI。

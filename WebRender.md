@@ -64,5 +64,5 @@ dorowolf/akari-bot-webrender
 如果终端中返回了 `long_tag` 类型的容器 ID，证明容器已成功创建。
 在终端内运行 `docker logs akari-bot-webrender` 可以查看机器人日志。此处的 `akari-bot-webrender` 为容器名，若你忘记定义容器名，可以替换为容器 ID。
 
-=== 配置 ===
+### 配置
 请在机器人配置文件中 `remote_web_render_url` 配置项填写访问地址，如 `http://127.0.0.1:15551`。将 `remote_only` 设为 `true` 以仅允许使用远程服务。

@@ -4,7 +4,7 @@ WebRender 为小可的外置服务，主要用于处理 Wiki infobox 图片渲�
 
 
 ## 直接搭建
-此服务目前已内置在机器人项目中，无须额外搭建。详见[自搭建指南#WebRender](https://github.com/Teahouse-Studios/akari-bot/wiki/%E8%87%AA%E6%90%AD%E5%BB%BA%E6%8C%87%E5%8D%97#WebRender)。
+此服务目前已内置在机器人项目中，无须额外搭建。详见[[自搭建指南#WebRender]]。
 
 ## 远程搭建
 ### 直接下载

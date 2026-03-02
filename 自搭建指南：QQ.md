@@ -106,9 +106,9 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
-安装 LLOneBot 完成后重新登录 QQ，进入 LLOneBot 的设置页。
+运行 LLOneBot，重新登录 QQ，进入 LLOneBot 的 WebUI。
 
-打开"启用反向 Websocket 服务"，点击下方的"添加"，并添加好反向 Websocket 监听地址。在示例中为 `ws://127.0.0.1:8080/ws`，注意不要删去后面的 `/ws`。
+点击 OneBot 11 协议配置，关闭正向连接开关，打开反向连接开关，在“反向 WebSocket 监听地址”中点击“添加”，并添加好反向 Websocket 监听地址。在示例中为 `ws://127.0.0.1:8080/ws`，注意不要删去后面的 `/ws`。
 
 关闭设置窗口，确认配置文件保存。
 

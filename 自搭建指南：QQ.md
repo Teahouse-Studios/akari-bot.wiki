@@ -93,7 +93,7 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ### 安装
 
-请参考[官方文档](https://luckylillia.com/guide/install)中的说明进行插件的安装。
+请参考[官方文档](https://luckylillia.com/guide/choice_install)中的说明进行安装。
 
 > [!WARNING]
 > 不建议用户随意更新 QQ 客户端。由于 QQ 客户端检测机制可能的变化，更新客户端可能会导致原有方案不可用。

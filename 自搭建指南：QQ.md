@@ -16,7 +16,7 @@ QQ 官方会监测账号行为以区分正常用户和机器人，例如检测�
 ## Lagrange
 
 > [!CAUTION]
-> 2025 年 10 月 25 日，Lagrange 于 GitHub 中的存储库已被归档，开发者已无力继续维护此项目。
+> 2025 年 10 月 12 日，Lagrange 于 GitHub 中的存储库已被归档，开发者已无力继续维护此项目。
 
 [Lagrange](https://github.com/KonataDev/Lagrange.Core) 是一个 NTQQ 协议相关的开源项目。包括目前实现 Linux NTQQ 协议的 `Lagrange.Core` 和提供 OneBot-V11 API 的 `Lagrange.Onebot` 两部分。
 

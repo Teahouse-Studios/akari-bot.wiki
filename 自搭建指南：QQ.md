@@ -113,11 +113,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 关闭设置窗口，确认配置文件保存。
 
 > [!NOTE]
-> 假如你在服务器上使用此方法部署，可能需要定时清理过高的内存占用。
+> 假如你在服务器上使用此协议部署，可能需要定时清理过高的内存占用。
 
 ## NapCatQQ
 
-[NapCatQQ](https://github.com/NapNeko/NapCatQQ) 是在后台低占用运行的无头（没有界面）NTQQ 机器人框架。
+[NapCatQQ](https://github.com/NapNeko/NapCatQQ) 是在后台低占用运行的无头（没有界面）NTQQ 机器人协议。
 
 注意相同账号不能同时登录原版 QQ 和 NapCatQQ。
 

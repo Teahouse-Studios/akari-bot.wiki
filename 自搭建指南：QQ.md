@@ -85,11 +85,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 > [!NOTE]
 > 若在配置中遇到问题，请参见 [Lagrange 官方文档](https://lagrangedev.github.io/Lagrange.Doc/v1/Lagrange.OneBot)。
 
-## LLOneBot
+## LLOneBot / LLTwoBot
 
-[LLOneBot](https://github.com/LLOneBot/LLOneBot) 是 Liteloader 的插件之一，可以使 NTQQ 支持 OneBot11 协议进行 QQ 机器人开发。
+原 [LLOneBot](https://github.com/LLOneBot/LLOneBot) 是 [LiteLoader](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) 的插件之一，可以使 NTQQ 支持 OneBot11 协议进行 QQ 机器人开发。
 
-[LiteLoaderQQNT](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT)（LiteLoader）是 NTQQ 的插件加载器，允许通过插件注入 QQ 实现某些特定的功能。
+现已改名为 LLTwoBot，并改为基于 [PMHQ](https://github.com/linyuchen/PMHQ)。
 
 ### 安装
 

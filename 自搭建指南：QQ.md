@@ -355,14 +355,3 @@ bin/unidbg-fetch-qsign --basePath=txlib/<你要使用的版本>
 ```
 
 重启 Go-cqhttp 来应用最终配置。
-
-### QQ 频道消息处理（Beta）
-
-根据 Go-cqhttp 文档，iPad / Android Pad / Android Phone 协议支持处理 QQ 频道消息。
-
-QQ 频道消息的处理仍然处于测试阶段，由于 Go-cqhttp 对频道消息支持的不完善，频道内消息无法撤回，且频道列表不会自动刷新（加入新频道需要手动重启一次 Go-cqhttp）。
-
-在其生成的 `device.json` 中寻找 `"protocol":6,` 字段，将本处的数值修改为 `1`（Android Phone）、`5`（iPad）或 `6`（Android Pad）均可启用此功能。
-
-> [!NOTE]
-> 关于 Go-cqhttp 选用以上方式登录时出现的的 Code45 或其他登录问题，请根据 Go-cqhttp 官方 [Issue](https://github.com/Mrs4s/go-cqhttp) 对照解决，或选用除以上协议外的其他协议。

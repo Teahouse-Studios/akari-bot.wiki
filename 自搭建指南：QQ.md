@@ -99,7 +99,7 @@ QQ 官方会监测账号行为以区分正常用户和机器人，例如检测�
 
 ## Lagrange.OneBot
 
-[Lagrange](https://github.com/LagrangeDev/Lagrange.Core) 是一个 NTQQ 协议相关的开源项目。包括目前实现 Linux NTQQ 协议的 `Lagrange.Core` 和提供 OneBot-V11 API 的 `Lagrange.Onebot` 两部分。
+[Lagrange](https://github.com/LagrangeDev/Lagrange.Core) 是一个 NTQQ 协议相关的开源项目。`Lagrange.Onebot` 是 Lagrange.Core v1 提供 OneBot-V11 API 的实现。
 
 > [!CAUTION]
 > 2025 年 10 月 10 日，Lagrange.OneBot 作为 Lagrange.Core V1 产物，已被归档在仓库的 v1 分支。LagrangeDev 组织已宣布停止积极维护。

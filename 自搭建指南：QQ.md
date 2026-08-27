@@ -206,11 +206,6 @@ Please Edit the appsettings.json to set configs and press any key to continue
 强制杀死 QQ 进程并重新启动 QQ 来应用 OpenShamrock 配置文件。
 
 ## Go-cqhttp
-
-[Go-cqhttp](https://github.com/Mrs4s/go-cqhttp) 是基于 [Mirai](https://github.com/mamoe/mirai) 以及 [MiraiGo](https://github.com/Mrs4s/MiraiGo) 的 OneBot Golang 原生实现。是基于 QQ Android 协议支持的机器人框架库。
-
-一个新注册的 QQ 账号仅需完成基础配置即可，但为了避免在机器人使用后期时遇到 Code45 等问题，建议配置使用签名服务器。
-
 > [!CAUTION]
 > 根据 [go-cqhttp/issue#2471](https://github.com/Mrs4s/go-cqhttp/issues/2471)，开发者已无力继续维护此项目。
 >
@@ -218,6 +213,10 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 > [!CAUTION]
 > 由于 QQ 官方的持续检测，使用 Go-cqhttp 连接的成功率越来越低。即使成功连接，也可能面临频繁冻结等情况。不推荐任何用户再使用此方案连接 QQ 平台。
+
+[Go-cqhttp](https://github.com/Mrs4s/go-cqhttp) 是基于 [Mirai](https://github.com/mamoe/mirai) 以及 [MiraiGo](https://github.com/Mrs4s/MiraiGo) 的 OneBot Golang 原生实现。是基于 QQ Android 协议支持的机器人框架库。
+
+一个新注册的 QQ 账号仅需完成基础配置即可，但为了避免在机器人使用后期时遇到 Code45 等问题，建议配置使用签名服务器。
 
 ### 下载与安装
 

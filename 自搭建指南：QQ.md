@@ -13,83 +13,10 @@ QQ 官方会监测账号行为以区分正常用户和机器人，例如检测�
 > [!CAUTION]
 > 如果出现 QQ 账号被冻结等情况，我们无力解决此类问题，也不会为相应后果负责。
 
-## Lagrange
 
-> [!CAUTION]
-> 2025 年 10 月 10 日，Lagrange.OneBot 作为 Lagrange.Core V1 产物，已被归档在仓库的 v1 分支。LagrangeDev 组织已宣布停止积极维护。
+## LLBot
 
-[Lagrange](https://github.com/LagrangeDev/Lagrange.Core) 是一个 NTQQ 协议相关的开源项目。包括目前实现 Linux NTQQ 协议的 `Lagrange.Core` 和提供 OneBot-V11 API 的 `Lagrange.Onebot` 两部分。
-
-### 下载与安装
-
-如果你想使用 Docker 搭建 Lagrange，请转到[使用 Docker](https://github.com/LagrangeDev/Lagrange.Core/blob/master/Docker_zh.md)。
-
-推荐从 Lagrange 的 [GitHub Release](https://github.com/LagrangeDev/Lagrange.Core/releases) 上下载 Nightly 版本。
-
- | 系统类型           | 压缩文件 | 
- | -------------------- | ----------------------------------------------------------- | 
- | Intel 版 MacOS     | `Lagrange.OneBot_osx-x64_8.0.zip` | 
- | M1 版 MacOS        | `Lagrange.OneBot_osx-arm64_8.0.zip` | 
- | 64 位 Linux        | `Lagrange.Onebot_linux-x64_8.0.zip` | 
- | arm64 Linux        | `Lagrange.OneBot_linux-arm64_8.0.zip` | 
- | armv7 Linux        | `Lagrange.OneBot_linux-arm_8.0.zip` | 
- | 64 位 Linux (musl) | `Lagrange.Onebot_linux-musl-x64_8.0.zip` | 
- | arm64 Linux (musl) | `Lagrange.OneBot_linux-musl-arm64_8.0.zip` | 
- | armv7 Linux (musl) | `Lagrange.OneBot_linux-musl-arm_8.0.zip` | 
- | 32 位 Windows      | `Lagrange.OneBot_win-x86_8.0.zip` | 
- | 64 位 Windows      | `Lagrange.OneBot_win-x64_8.0.zip` | 
-
-解压下载好的文件到一个已经预先准备好的文件夹中。
-
-运行 Lagrange。此时将提示： 
-```
-No exist config file, create it now... 
-Please Edit the appsettings.json to set configs and press any key to continue
-```
-
-程序将会自动在存放 Lagrange 文件夹的目录下生成一个默认配置文件 `appsettings.json`。
-
-### 配置
-
-请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
-
-   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
-
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
-
-接下来，请在 Lagrange 的配置文件中设置对应的连接方式。
-
-```
- {
-  ...
-  "Implementations": [
-    {
-      // 使用反向 WebSocket 服务
-      "Type": "ReverseWebSocket",
-      // 此处填写先前的 IP 地址和端口
-      "Host": "127.0.0.1",
-      "Port": 8080,
-      "Suffix": "/ws",
-      ...
-    }
-    ...
-  ]
-}
-```
-
-> [!IMPORTANT]
-> 请删除 JSON 文件的所有注释，否则无法正常读取。
-
-修改完文件后扫码登录即可。 
-
-> [!NOTE]
-> 若在配置中遇到问题，请参见 [Lagrange 官方文档](https://lagrangedev.github.io/Lagrange.Doc/v1/Lagrange.OneBot)。
-
-## LLOneBot / LLTwoBot
-
-原 [LLOneBot](https://github.com/LLOneBot/LLOneBot) 是 [LiteLoader](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) 的插件之一，可以使 NTQQ 支持 OneBot11 协议进行 QQ 机器人开发。
-
-现已改名为 LLTwoBot，并改为基于 [PMHQ](https://github.com/linyuchen/PMHQ)。
+[LLBot](https://github.com/LLOneBot/LuckyLilliaBot)（LuckyLiliaBot，早期名称为 LLOneBot/LLTwoBot）曾是 [LiteLoader](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) 的插件之一，现基于 [PMHQ](https://github.com/linyuchen/PMHQ)。可以使 NTQQ 支持 OneBot11 协议进行 QQ 机器人开发。
 
 ### 安装
 
@@ -169,6 +96,78 @@ Please Edit the appsettings.json to set configs and press any key to continue
 也可以使用 WebUI 进行配置，详见 [NapCat 手册](https://napneko.github.io/config/basic)。
 
 修改完文件后请根据 [NapCat 手册教程](https://napneko.github.io/guide/install)启动程序，扫码登录即可。
+
+## Lagrange.OneBot
+
+> [!CAUTION]
+> 2025 年 10 月 10 日，Lagrange.OneBot 作为 Lagrange.Core V1 产物，已被归档在仓库的 v1 分支。LagrangeDev 组织已宣布停止积极维护。
+
+[Lagrange](https://github.com/LagrangeDev/Lagrange.Core) 是一个 NTQQ 协议相关的开源项目。包括目前实现 Linux NTQQ 协议的 `Lagrange.Core` 和提供 OneBot-V11 API 的 `Lagrange.Onebot` 两部分。
+
+### 下载与安装
+
+如果你想使用 Docker 搭建 Lagrange，请转到[使用 Docker](https://github.com/LagrangeDev/Lagrange.Core/blob/master/Docker_zh.md)。
+
+推荐从 Lagrange 的 [GitHub Release](https://github.com/LagrangeDev/Lagrange.Core/releases) 上下载 Nightly 版本。
+
+ | 系统类型           | 压缩文件 | 
+ | -------------------- | ----------------------------------------------------------- | 
+ | Intel 版 MacOS     | `Lagrange.OneBot_osx-x64_8.0.zip` | 
+ | M1 版 MacOS        | `Lagrange.OneBot_osx-arm64_8.0.zip` | 
+ | 64 位 Linux        | `Lagrange.Onebot_linux-x64_8.0.zip` | 
+ | arm64 Linux        | `Lagrange.OneBot_linux-arm64_8.0.zip` | 
+ | armv7 Linux        | `Lagrange.OneBot_linux-arm_8.0.zip` | 
+ | 64 位 Linux (musl) | `Lagrange.Onebot_linux-musl-x64_8.0.zip` | 
+ | arm64 Linux (musl) | `Lagrange.OneBot_linux-musl-arm64_8.0.zip` | 
+ | armv7 Linux (musl) | `Lagrange.OneBot_linux-musl-arm_8.0.zip` | 
+ | 32 位 Windows      | `Lagrange.OneBot_win-x86_8.0.zip` | 
+ | 64 位 Windows      | `Lagrange.OneBot_win-x64_8.0.zip` | 
+
+解压下载好的文件到一个已经预先准备好的文件夹中。
+
+运行 Lagrange。此时将提示： 
+```
+No exist config file, create it now... 
+Please Edit the appsettings.json to set configs and press any key to continue
+```
+
+程序将会自动在存放 Lagrange 文件夹的目录下生成一个默认配置文件 `appsettings.json`。
+
+### 配置
+
+请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
+
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
+
+填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
+
+接下来，请在 Lagrange 的配置文件中设置对应的连接方式。
+
+```
+ {
+  ...
+  "Implementations": [
+    {
+      // 使用反向 WebSocket 服务
+      "Type": "ReverseWebSocket",
+      // 此处填写先前的 IP 地址和端口
+      "Host": "127.0.0.1",
+      "Port": 8080,
+      "Suffix": "/ws",
+      ...
+    }
+    ...
+  ]
+}
+```
+
+> [!IMPORTANT]
+> 请删除 JSON 文件的所有注释，否则无法正常读取。
+
+修改完文件后扫码登录即可。 
+
+> [!NOTE]
+> 若在配置中遇到问题，请参见 [Lagrange 官方文档](https://lagrangedev.github.io/Lagrange.Doc/v1/Lagrange.OneBot)。
 
 ## OpenShamrock
 

@@ -2,42 +2,73 @@
 
 ## 说明
 
-目前，大多数群聊中的 QQ 机器人都采用"伪用户"的方式，即通过第三方软件接入已注册的 QQ 账号。从 QQ 官方的角度来看，这些软件属于"外挂软件"，QQ 官方对此类实现采取了各种技术和非技术手段进行打击。
+目前，大多数群聊中的 QQ 机器人都采用“伪用户”的方式，即通过第三方软件接入已注册的 QQ 账号。从 QQ 官方的角度来看，这些软件属于“外挂软件”，并对此类实例采取了各种手段进行打击。
 
 QQ 官方会监测账号行为以区分正常用户和机器人，例如检测异常登录方式或频繁的多地区登录等。虽然具体的检测细节未知，但已经确认的是，当 QQ 账号被识别为机器人时，可能会面临警告、封禁，甚至临时或**永久冻结**的处罚。
 
-虽然不同方案之间存在较大差异（例如基于 Android QQ 协议的 [Go-cqhttp](#Go-cqhttp) 已基本无法使用，而基于 NTQQ 协议的 [Lagrange](#Lagrange) 和 [NapCatQQ](#NapCatQQ) 方案则较为稳定），但这些方案均由第三方软件社区提供，并不受到官方支持。
+虽然不同方案之间存在较大差异（例如基于 Android QQ 协议的 [Go-cqhttp](#Go-cqhttp) 已基本无法使用，而基于 NTQQ 协议的 [Lagrange](#Lagrange.Milky) 和 [NapCatQQ](#NapCatQQ) 方案则较为稳定），但这些方案均由第三方社区提供，并不受到官方支持。
 
-因此，是否在 QQ 平台上搭建非官方机器人需要谨慎考虑。同时，第三方方案的可用性可能会随时间变化，我们无法提供任何保证。在 QQ 平台上选择使用何种方案取决于个人意愿。 
+因此，是否在 QQ 平台上搭建第三方机器人需要谨慎考虑。同时，第三方方案的可用性可能会随时间变化，我们无法提供任何保证。在 QQ 平台上选择使用何种方案取决于个人意愿。 
 
 > [!CAUTION]
 > 如果出现 QQ 账号被冻结等情况，我们无力解决此类问题，也不会为相应后果负责。
 
+## Lagrange.Milky
 
-## LLBot
+[Lagrange](https://github.com/LagrangeDev/Lagrange.Core) 是一个 NTQQ 协议相关的开源项目。`Lagrange.Milky` 是 Lagrange.Core v2 提供 Milky API 的实现。
 
-[LLBot](https://github.com/LLOneBot/LuckyLilliaBot)（LuckyLiliaBot，早期名称为 LLOneBot/LLTwoBot）曾是 [LiteLoader](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) 的插件之一，现基于 [PMHQ](https://github.com/linyuchen/PMHQ)。可以使 NTQQ 支持 OneBot11 协议进行 QQ 机器人开发。
+### 下载与安装
 
-### 安装
-
-请参考[官方文档](https://luckylillia.com/guide/choice_install)中的说明进行安装。
+请按照 [Lagrange.Milky 文档](https://lagrangedev.github.io/Lagrange.Milky.Document/)自行完成安装、登录和配置部分。
 
 > [!WARNING]
-> 不建议用户随意更新 QQ 客户端。由于 QQ 客户端检测机制可能的变化，更新客户端可能会导致原有方案不可用。
+> 使用此协议需要自行申请 Signer Token 并写入配置文件中，否则无法正常启动。获取 Signer Token 请参见[此文档](https://github.com/LagrangeDev/SignApiGuide)。
 
 ### 配置
 
-请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
+请在配置文件 `bot_milky.toml` 填写以下配置项：
 
-   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
+   `qq_host = "https://127.0.0.1:8080"` - 将会在填写的 URL 开启一个 HTTP 服务器。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
+填写完毕后，请在 `bot_milky.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
-运行 LLOneBot，重新登录 QQ，进入 LLOneBot 的 WebUI。
+## Yogurt
+Yogurt 是基于 acidify-core 实现的 Milky 协议端。
 
-点击 OneBot 11 协议配置，关闭正向连接开关，打开反向连接开关，在“反向 WebSocket 监听地址”中点击“添加”，并添加好反向 Websocket 监听地址。在示例中为 `ws://127.0.0.1:8080/ws`，注意不要删去后面的 `/ws`。
+### 下载与安装
 
-关闭设置窗口，确认配置文件保存。
+请按照 [Yogurt 手册](https://acidify.ntqqrev.org/docs/yogurt/start)自行完成安装、登录和配置部分。
+
+> [!WARNING]
+> 使用此协议需要自行申请 Signer Token 并写入配置文件中，否则无法正常启动。获取 Signer Token 请参见[此文档](https://github.com/LagrangeDev/SignApiGuide)。
+
+### 配置
+
+请在配置文件 `bot_milky.toml` 填写以下配置项：
+
+   `qq_host = "https://127.0.0.1:8080"` - 将会在填写的 URL 开启一个 HTTP 服务器。
+
+填写完毕后，请在 `bot_milky.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
+
+## LLBot
+
+[LLBot](https://github.com/LLOneBot/LuckyLilliaBot)（LuckyLiliaBot，早期名称为 LLOneBot/LLTwoBot）曾是 [LiteLoader](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) 的插件之一，现基于 [PMHQ](https://github.com/linyuchen/PMHQ)。
+
+### 安装
+
+请参考[官方文档](https://luckylillia.com/guide/choice_install)中的说明进行安装，并启用反向 WebSocket（OneBot）。
+
+### 配置
+
+请在配置文件 `bot_onebot.toml` 填写以下配置项：
+
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器。
+
+或在配置文件 `bot_milky.toml` 填写以下配置项：
+
+   `qq_host = "https://127.0.0.1:8080"` - 将会在填写的 URL 开启一个 HTTP 服务器。
+
+填写完毕后，请在 `bot_onebot.toml`（或 `bot_milky.toml`）配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 > [!NOTE]
 > 假如你在服务器上使用此协议部署，可能需要定时清理过高的内存占用。
@@ -52,50 +83,20 @@ QQ 官方会监测账号行为以区分正常用户和机器人，例如检测�
 
 请先安装官方 QQ，若 QQ 版本过低可能会导致程序无法正常启动。
 
-从 NapCatQQ 的 [GitHub Release](https://github.com/NapNeko/NapCatQQ/releases) 下载最新的版本。
+请按照 [NapCat 官方手册](https://napneko.github.io/guide/start-install)下载安装。按照[基础配置](https://napneko.github.io/config/basic)和自身需求修改配置文件。
 
 > [!WARNING]
 > 不建议用户随意更新 QQ 客户端。由于 QQ 客户端检测机制可能的变化，更新客户端可能会导致原有方案不可用。
 
 ### 配置
 
-请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
+请在配置文件 `bot_onebot.toml` 填写以下配置项：
 
-   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
+   `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
-安装 NapCatQQ 完成后，你需要修改 `config/onebot11.json` 的内容，并重名为 `onebot11_<机器人 QQ 号>.json`。
+填写完毕后，请在 `bot_onebot.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
-接下来，请在 NapCatQQ 的配置文件中设置对应的连接方式。
-
-```
-{
-    ...
-    "websocketClients": [
-      {
-        "name": "AkariBot",// 名字不能重复 唯一标识
-        "enable": true,//启用状态
-        "url": "ws://127.0.0.1:8080/ws",// 上报地址
-        "messagePostFormat": "array",// 消息上报格式 string/array
-        "reportSelfMessage": false,// 是否上报自身消息
-        "reconnectInterval": 5000,// 重连间隔
-        "token": "",// 鉴权密钥
-        "debug": false,// raw数据上报
-        "heartInterval": 30000,// 心跳周期
-      }
-    ]
-    ...
-}
-    ...
-}
-```
-
-> [!IMPORTANT]
-> 请删除 JSON 文件的所有注释，否则无法正常读取。
-
-也可以使用 WebUI 进行配置，详见 [NapCat 手册](https://napneko.github.io/config/basic)。
-
-修改完文件后请根据 [NapCat 手册教程](https://napneko.github.io/guide/install)启动程序，扫码登录即可。
+<!--已归档-->
 
 ## Lagrange.OneBot
 
@@ -135,11 +136,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ### 配置
 
-请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
+请在配置文件 `bot_onebot.toml` 填写以下配置项：
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
+填写完毕后，请在 `bot_onebot.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 接下来，请在 Lagrange 的配置文件中设置对应的连接方式。
 
@@ -193,11 +194,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ### 配置
 
-请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
+请在配置文件 `bot_onebot.toml` 填写以下配置项：
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
+填写完毕后，请在 `bot_onebot.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 安装 OpenShamrock 完成后，请配置以下选项：
 
@@ -251,11 +252,11 @@ Please Edit the appsettings.json to set configs and press any key to continue
 
 ### 基础配置
 
-请在配置文件 `bot_aiocqhttp.toml` 填写以下配置项：
+请在配置文件 `bot_onebot.toml` 填写以下配置项：
 
    `qq_host = "127.0.0.1:8080"` - 将会在填写的 IP 地址和端口中开启一个 Websocket 服务器，用于 Lagrange 反向连接。
 
-填写完毕后，请在 `bot_aiocqhttp.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
+填写完毕后，请在 `bot_onebot.toml` 配置文件中的 `enable` 选项设置为 `true` 以启用此客户端。
 
 接下来，请在 Go-cqhttp 的配置文件中设置对应的连接方式。
 
